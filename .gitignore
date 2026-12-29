@@ -1,0 +1,10 @@
+# Private chats and reports must never be committed
+chat-reports/
+_chat.txt
+WhatsApp Chat*
+result.json
+message_*.json
+*.zip
+
+__pycache__/
+.DS_Store
